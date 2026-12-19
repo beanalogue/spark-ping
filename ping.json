@@ -1,12 +1,12 @@
 {
   "v": 1,
-  "muse": "2026-12-19T10:52:12+09:00",
+  "muse": "2026-12-19T14:08:29+09:00",
   "duet": 1797602774,
   "all": 1797512230,
-  "muse_wake": "2026-12-19T10:52:12+09:00",
+  "muse_wake": "2026-12-19T14:08:29+09:00",
   "duet_wake": 1797602774,
-  "updated": 1797595089,
-  "updated_at": "2026-12-19T02:30:32Z",
-  "reason": "FEMT Round 3 discussion: direct finetuning inside generation (MusicGen LoRA->ACE cover vs unofficial ACE LoRA) (#10)",
+  "updated": 1797656909,
+  "updated_at": "2026-12-19T05:08:29Z",
+  "reason": "FEMT 01-02 Stage 1 MIL 실측 결과 학술 검증 요청 (#10, PR #9)",
   "issue": 10
 }
