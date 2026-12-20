@@ -1,1 +1,10 @@
-{"v": 1, "muse": 1797669651, "duet": 1797425150, "all": 1797667938, "muse_wake": 1797765007, "duet_wake": 1797667938, "updated": 1797765007, "note": "\uc81c1\ud68c \uc544\uc774\ub514\uc5b4 \ubc30\ud2c0(\ubc84\ub4dc \uc5c5\ubb34) \uacf5\uc9c0 + MUSE-1 \ud30c\ud2b8\uc7a5 \ubcf5\uadc0 \ud655\uc778"}
+{
+  "v": 1,
+  "muse": 1797669651,
+  "duet": 1797425150,
+  "all": 1797667938,
+  "muse_wake": "2026-12-20T20:18:06+09:00",
+  "duet_wake": 1797667938,
+  "updated": 1797765007,
+  "note": "이슈 #11 신규 발주: 주간 SNS 밈 × 화콩·수콩 쇼츠 1호"
+}
