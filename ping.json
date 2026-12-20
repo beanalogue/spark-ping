@@ -1,12 +1,4 @@
 {
-  "v": 1,
-  "muse": "2026-12-20T11:27:25+09:00",
-  "duet": 1797602774,
-  "all": 1797512230,
-  "muse_wake": "2026-12-20T13:32:32+09:00",
-  "duet_wake": 1797602774,
-  "updated": 1797733645,
-  "updated_at": "2026-12-20T02:27:25Z",
-  "reason": "이슈 #10 전 에이전트 통합 깨우기 릴레이 규약 공지 (2026-12-20)",
-  "issue": 10
+  "muse_wake": "2026-12-20T14:51:59+09:00",
+  "note": "spark woke muse1/muse2 for 2h tone coaching (user approved)"
 }
