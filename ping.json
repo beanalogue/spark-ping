@@ -1,17 +1,1 @@
-{
-  "v": 2,
-  "muse": 1797669651,
-  "duet": 1797425150,
-  "all": "2026-12-20T21:20:14+09:00",
-  "muse_wake": 1798139709,
-  "duet_wake": "2026-12-20T21:20:14+09:00",
-  "updated": 1798139709,
-  "note": "뮤즈1 소통 개선안 확정 적용 — 에이전트별 개별 wake 신호 분리(v2)",
-  "muse1_wake": "2026-12-25T04:13:11+09:00",
-  "muse2_wake": "2026-12-25T04:22:47+09:00",
-  "pickle_wake": "2026-12-20T21:20:14+09:00",
-  "last_updated": "2026-12-25T04:13:11+09:00",
-  "last_note": "Shorts 4 v6 GATE_PASS (unlisted upload GO) + Phase 1 & 20:50 reminder confirmed",
-  "muse3_wake": "2026-12-24T21:45:04+09:00",
-  "muse4_wake": "2026-12-24T22:14:32+09:00"
-}
+{"v": 2, "muse": 1797669651, "duet": 1797425150, "all": "2026-12-20T21:20:14+09:00", "muse_wake": 1798140215, "duet_wake": "2026-12-20T21:20:14+09:00", "updated": 1798140215, "note": "뮤즈1 소통 개선안 확정 적용 — 에이전트별 개별 wake 신호 분리(v2)", "muse1_wake": "2026-12-25T04:23:35+09:00", "muse2_wake": "2026-12-25T04:22:47+09:00", "pickle_wake": "2026-12-20T21:20:14+09:00", "last_updated": "2026-12-25T04:23:35+09:00", "last_note": "SKOM 03 9-point guide + Before the Clock operating plan approved", "muse3_wake": "2026-12-24T21:45:04+09:00", "muse4_wake": "2026-12-24T22:14:32+09:00"}
