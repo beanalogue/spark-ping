@@ -7,11 +7,11 @@
   "duet_wake": "2026-12-25T20:47:53+09:00",
   "updated": 1798752374,
   "note": "뮤즈1 소통 개선안 확정 적용 — 에이전트별 개별 wake 신호 분리(v2)",
-  "muse1_wake": "2027-01-01T06:26:14+09:00",
+  "muse1_wake": "2027-01-01T06:28:21+09:00",
   "muse2_wake": "2027-01-01T06:27:34+09:00",
   "pickle_wake": "2026-12-31T20:52:58+09:00",
-  "last_updated": "2027-01-01T06:26:14+09:00",
-  "last_note": "EP02 v4 judgment and bridge #618 queued",
+  "last_updated": "2027-01-01T06:28:21+09:00",
+  "last_note": "EP02 v4 final judgment 8265809924 muse2 receipt 8265848248 waiting bridge618",
   "muse3_wake": "2026-12-31T22:15:24+09:00",
   "muse4_wake": "2027-01-01T05:59:12+09:00"
 }
