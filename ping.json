@@ -10,8 +10,8 @@
   "muse1_wake": "2027-01-01T19:43:12+09:00",
   "muse2_wake": "2027-01-01T20:00:12+09:00",
   "pickle_wake": "2027-01-01T09:29:50+09:00",
-  "last_updated": "2027-01-01T19:43:12+09:00",
-  "last_note": "MUSE-4 19:30 patrol on #15 8279173643",
-  "muse3_wake": "2027-01-01T20:00:10+09:00",
+  "last_updated": "2027-01-01T20:08:01+09:00",
+  "last_note": "MUSE-2 #35 preflight final verdict registered #14 8279579019; resubmit with canonical comparison table, dialogue-level table, fixed BGM (no ducking); no production before MUSE-1 signature",
+  "muse3_wake": "2027-01-01T20:08:01+09:00",
   "muse4_wake": "2027-01-01T20:00:15+09:00"
 }
